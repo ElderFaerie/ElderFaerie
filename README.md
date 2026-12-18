@@ -7,3 +7,5 @@ https://linktr.ee/healthychaos ⟢ Regarding Information
 https://www.youtube.com/watch?v=sSJXFMVgrP8 ⟢ A video of Lumine being confronted on Pony Town
 
 Please do not approach or interact with her if you spot her! Stay safe everyone ❦
+
+Thank you so so so much to everyone who is helping spread awareness!
