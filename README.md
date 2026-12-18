@@ -1,6 +1,6 @@
 Spreading Awareness!! 
 
-If you are in the CRK area on Pony Town, please beware the user LumineSyrupCookie/SHADOWMILKCOOKIE/ShadowNightLive! She is a 26 year old who has groomed multiple minors. 
+If you are in the CRK area on Pony Town, please beware of the user LumineSyrupCookie/SHADOWMILKCOOKIE/ShadowNightLive! She is a 26 year old who has groomed multiple minors. 
 
 https://linktr.ee/healthychaos ⟢ Regarding Information
 
